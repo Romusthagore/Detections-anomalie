@@ -1,0 +1,12 @@
+train: train/images
+val: valid/images
+
+nc: 7
+names:
+  - accessoire_conducteur    # Index 0
+  - boulon_connecteur        # Index 1
+  - conducteur               # Index 2
+  - isolateur                # Index 3
+  - pied_pylone              # Index 4
+  - pylone                   # Index 5
+  - traverse_bras            # Index 6

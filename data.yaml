@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 18
+names: ['glass insulator', 'glass insulator big shackle', 'glass insulator small shackle', 'glass insulator tower shackle', 'lightning rod shackle', 'lightning rod suspension', 'polymer insulator', 'polymer insulator lower shackle', 'polymer insulator tower shackle', 'polymer insulator upper shackle', 'spacer', 'sphere', 'spiral damper', 'stockbridge damper', 'tower id plate', 'vari-grip', 'yoke', 'yoke suspension']
+
+roboflow:
+  workspace: electrique
+  project: inspection-of-power-line-mascw
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/electrique/inspection-of-power-line-mascw/dataset/1
